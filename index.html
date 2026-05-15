@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maktab Yangiliklari Portali</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+    <div class="header-container">
+        <div class="logo">
+            <h1>📰 Maktab Yangiliklari</h1>
+            <p>Eng so'nggi maktab yangiliklari</p>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#home" class="nav-link active" data-section="home">Bosh sahifa</a></li>
+                <li><a href="#news" class="nav-link" data-section="news">Yangiliklar</a></li>
+                <li><a href="#events" class="nav-link" data-section="events">Tadbirlar</a></li>
+                <li><a href="#gallery" class="nav-link" data-section="gallery">Galereya</a></li>
+                <li><a href="#contact" class="nav-link" data-section="contact">Bog'lanish</a></li>
+            </ul>
+        </nav>  
+        <div class="auth-buttons">
+            <button class="auth-btn login-btn" onclick="openLoginModal()">
+                <i class="fas fa-sign-in-alt"></i> Kirish
+            </button>
+            <button class="auth-btn register-btn" onclick="openRegisterModal()">
+                <i class="fas fa-user-plus"></i> Ro'yxatdan o'tish
+            </button>
+        </div>
+    </div>
+</header>
+
+    <main>
+        <!-- HOME SECTION -->
+        <section id="home" class="section active">
+            <div class="breaking-news" id="breakingNews">
+                <span>TEZKOR</span>
+                <p>🚨 10-mart kuni "Ochiq eshiklar kuni" bo'lib o'tadi!</p>
+            </div>
+
+            <div class="featured-news">
+                <div class="main-news">
+                    <img src="https://studmentor.in/wp-content/uploads/2026/02/News-Headlines-for-School-Assembly-%E2%80%93-14-February-2026-1024x576.jpg" alt="Main news">
+                    <div class="news-content">
+                        <span class="news-category">Muhim</span>
+                        <h2>Maktabimiz yangi xalqaro loyihada ishtirok etadi</h2>
+                        <div class="news-meta">
+                            <span>📅 20-fevral, 2026</span>
+                            <span>👤 Admin</span>
+                            <span>👁 234 ko'rish</span>
+                        </div>
+                        <p>Maktabimiz Yevropa Ittifoqining "Erasmus+" dasturi doirasida yangi loyihada ishtirok etish huquqini qo'lga kiritdi. Loyiha doirasida o'qituvchi va o'quvchilarimiz chet elda malaka oshirish imkoniyatiga ega bo'lishadi.</p>
+                    </div>
+                </div>
+
+                <div class="sidebar-news">
+                    <h3>📋 So'nggi Yangiliklar</h3>
+                    <div class="sidebar-item">
+                        <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?w=200" alt="News">
+                        <div>
+                            <h4>Matematika olimpiadasi g'oliblari taqdirlandi</h4>
+                            <small>📅 4-fevral</small>
+                        </div>
+                    </div>
+                    <div class="sidebar-item">
+                        <img src="https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?w=200" alt="News">
+                        <div>
+                            <h4>Maktab kutubxonasiga 500 ta yangi kitob keltirildi</h4>
+                            <small>📅 3-fevral</small>
+                        </div>
+                    </div>
+                    <div class="sidebar-item">
+                        <img src="https://images.unsplash.com/photo-1577896851231-70ef18881754?w=200" alt="News">
+                        <div>
+                            <h4>Ona tili haftaligi boshlandi</h4>
+                            <small>📅 2-fevral</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <h2 class="section-title">📌 Barcha Yangiliklar</h2>
+
+            <div class="news-grid" id="newsContainer">
+                <!-- News cards will be loaded here via JavaScript -->
+            </div>
+        </section>
+
+        <!-- NEWS SECTION -->
+        <section id="news" class="section">
+            <h2 class="section-title">📰 Barcha Yangiliklar</h2>
+            <div class="news-grid" id="allNewsContainer">
+                <!-- All news will be loaded here -->
+            </div>
+        </section>
+
+ <!-- EVENTS SECTION - To'liq va tekis joylashuv -->
+<section id="events" class="section">
+    <h2 class="section-title">📅 Tadbirlar 2026</h2>
+
+    <!-- MART, APREL, MAY yonma-yon -->
+    <div class="events-row">
+
+        <!-- MART 2026 -->
+        <div class="event-column">
+            <h3 class="month-title"># MART 2026</h3>
+
+            <div class="event-list">
+                <div class="event-item">
+                    <span class="event-number">#1.</span>
+                    <div class="event-content">
+                        <h4 class="event-name">Xalqaro xotin-qizlar kuni</h4>
+                        <p class="event-desc">Ona-onalar va qizlar ishtirokida bayram tadbiri</p>
+                        <div class="event-time-place">
+                            <span>11:00 - 13:00</span>
+                            <span>Aktlar zali</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="event-item">
+                    <span class="event-number">#2.</span>
+                    <div class="event-content">
+                        <h4 class="event-name">Botanika fanidan ochiq dars</h4>
+                        <p class="event-desc">7-sinf o'quvchilari uchun "O'simliklar dunyosi" mavzusida</p>
+                        <div class="event-time-place">
+                            <span>13:00 - 14:30</span>
+                            <span>108-xona</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="event-item">
+                    <span class="event-number">#3.</span>
+                    <div class="event-content">
+                        <h4 class="event-name">Ingliz tili klublari festivali</h4>
+                        <p class="event-desc">5-9 sinflar o'rtasida ingliz tilida sahna ko'rinishlari</p>
+                        <div class="event-time-place">
+                            <span>14:00 - 16:00</span>
+                            <span>Aktlar zali</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="event-item">
+                    <span class="event-number">#4.</span>
+                    <div class="event-content">
+                        <h4 class="event-name">Shaxmat turniri</h4>
+                        <p class="event-desc">Maktab chempionati. 3 ta guruhda o'tkaziladi</p>
+                        <div class="event-time-place">
+                            <span>10:00 - 15:00</span>
+                            <span>Kutubxona</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="event-item">
+                    <span class="event-number">#5.</span>
+                    <div class="event-content">
+                        <h4 class="event-name">Ochiq eshiklar kuni</h4>
+                        <p class="event-desc">Maktabga qabul qilish bo'yicha ma'lumotlar va ochiq darslar</p>
+                        <div class="event-time-place">
+                            <span>10:00 - 14:00</span>
+                            <span>Maktab binosi</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- APREL 2026 -->
+        <div class="event-column">
+            <h3 class="month-title"># APREL 2026</h3>
+
+            <div class="event-list">
+                <div class="event-item">
+                    <span class="event-number">#1.</span>
+                    <div class="event-content">
+                        <h4 class="event-name">Kitoblar bayrami</h4>
+                        <p class="event-desc">Kutubxona haftaligi. Kitob ko'rgazmasi va savdosi</p>
+                        <div class="event-time-place">
+                            <span>10:00 - 15:00</span>
+                            <span>Kutubxona</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="event-item">
+                    <span class="event-number">#2.</span>
+                    <div class="event-content">
+                        <h4 class="event-name">Xorazmiy o'qishlari</h4>
+                        <p class="event-desc">Matematika va informatika fanlaridan ilmiy konferensiya</p>
+                        <div class="event-time-place">
+                            <span>09:00 - 14:00</span>
+                            <span>211-xona</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="event-item">
+                    <span class="event-number">#3.</span>
+                    <div class="event-content">
+                        <h4 class="event-name">Jahon sog'liq kuni</h4>
+                        <p class="event-desc">Sog'lom turmush tarziga bag'ishlangan sport tadbirlari</p>
+                        <div class="event-time-place">
+                            <span>11:00 - 15:00</span>
+                            <span>Stadion</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="event-item">
+                    <span class="event-number">#4.</span>
+                    <div class="event-content">
+                        <h4 class="event-name">Kimyo laboratoriya kuni</h4>
+                        <p class="event-desc">8-9 sinflar uchun ochiq laboratoriya tajribalari</p>
+                        <div class="event-time-place">
+                            <span>13:00 - 15:30</span>
+                            <span>Kimyo xonasi</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="event-item">
+                    <span class="event-number">#5.</span>
+                    <div class="event-content">
+                        <h4 class="event-name">Kosmonavtika kuni</h4>
+                        <p class="event-desc">Kosmoga bag'ishlangan viktorina va filmlar namoyishi</p>
+                        <div class="event-time-place">
+                            <span>14:00 - 16:00</span>
+                            <span>Aktlar zali</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- MAY 2026 -->
+        <div class="event-column">
+            <h3 class="month-title"># MAY 2026</h3>
+
+            <div class="event-list">
+                <div class="event-item">
+                    <span class="event-number">#1.</span>
+                    <div class="event-content">
+                        <h4 class="event-name">Mehnat faxriylari bilan uchrashuv</h4>
+                        <p class="event-desc">Hurmatli ustozlar bilan ochiq suhbat</p>
+                        <div class="event-time-place">
+                            <span>14:00 - 16:00</span>
+                            <span>Kutubxona</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="event-item">
+                    <span class="event-number">#2.</span>
+                    <div class="event-content">
+                        <h4 class="event-name">Yosh biologlar konferensiyasi</h4>
+                        <p class="event-desc">O'quvchilarning ilmiy loyihalari himoyasi</p>
+                        <div class="event-time-place">
+                            <span>10:00 - 13:00</span>
+                            <span>Biologiya xonasi</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="event-item">
+                    <span class="event-number">#3.</span>
+                    <div class="event-content">
+                        <h4 class="event-name">Radio kuni</h4>
+                        <p class="event-desc">Maktab radiosining ilk eshittirishi</p>
+                        <div class="event-time-place">
+                            <span>12:00 - 13:00</span>
+                            <span>Radio studiya</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="event-item">
+                    <span class="event-number">#4.</span>
+                    <div class="event-content">
+                        <h4 class="event-name">G'alaba kuni</h4>
+                        <p class="event-desc">Urush qatnashchilarini tabriklash va konsert</p>
+                        <div class="event-time-place">
+                            <span>10:00 - 12:00</span>
+                            <span>Shahidlar xiyoboni</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="event-item">
+                    <span class="event-number">#5.</span>
+                    <div class="event-content">
+                        <h4 class="event-name">Oila kuni</h4>
+                        <p class="event-desc">Ona-onalar va bolalar ishtirokida sport musobaqalari</p>
+                        <div class="event-time-place">
+                            <span>15:00 - 18:00</span>
+                            <span>Stadion</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+        <!-- GALLERY SECTION -->
+        <section id="gallery" class="section">
+            <h2 class="section-title">🖼️ Galereya</h2>
+            <div class="gallery-container">
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=400" alt="Gallery image">
+                    <div class="gallery-overlay">
+                        <p>Matematika darsi</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=400" alt="Gallery image">
+                    <div class="gallery-overlay">
+                        <p>Robototexnika to'garagi</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://strategy.uz/files/news/23446/11.jpg" alt="Gallery image">
+                    <div class="gallery-overlay">
+                        <p>Sport musobaqasi</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://www.gazeta.uz/media/img/2016/03/Dpdgac14585456322181_l.jpg" alt="Gallery image">
+                    <div class="gallery-overlay">
+                        <p>Navro'z bayrami</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?w=400" alt="Gallery image">
+                    <div class="gallery-overlay">
+                        <p>O'qituvchilar kuni</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=400" alt="Gallery image">
+                    <div class="gallery-overlay">
+                        <p>Ekologik loyiha</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT SECTION -->
+        <section id="contact" class="section">
+            <h2 class="section-title">📞 Bog'lanish</h2>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3>Aloqa ma'lumotlari</h3>
+                    <p><strong>📞 Telefon:</strong> +998 71 123 45 67</p>
+                    <p><strong>📧 Email:</strong> info@maktab.uz</p>
+                    <p><strong>📍 Manzil:</strong> Xiva  sh., Yunusobod</p>
+                    <p><strong>🕒 Ish vaqti:</strong> Dushanba - Juma: 09:00 - 18:00</p>
+
+                    <h3 style="margin-top: 30px;">Ijtimoiy tarmoqlar</h3>
+                    <!-- Head qismida Font Awesome -->
+                        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+                        <!-- Contact bo'limida -->
+                        <div class="contact-social">
+                            <a href="https://t.me/matniyozovv_m" target="_blank" rel="noopener noreferrer" class="contact-social-link">
+                                <i class="fab fa-telegram"></i> Telegram
+                            </a>
+                            <a href="https://instagram.com/l7.matniyozovv" target="_blank" rel="noopener noreferrer" class="contact-social-link">
+                                <i class="fab fa-instagram"></i> Instagram
+                            </a>
+                            <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="contact-social-link">
+                                <i class="fab fa-facebook"></i> Facebook
+                            </a>
+                        </div>
+                </div>
+
+                <div class="contact-form">
+                    <h3>Xabar yuborish</h3>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" name="name" placeholder="Ismingiz" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" name="email" placeholder="Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" name="subject" placeholder="Mavzu" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea name="message" rows="5" placeholder="Xabaringiz" required></textarea>
+                        </div>
+                        <button type="submit" class="submit-btn">Yuborish</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3>Biz haqimizda</h3>
+                <p>Maktab yangiliklari portali - o'quvchilar, o'qituvchilar va ota-onalar uchun eng so'nggi maktab yangiliklarini yetkazib beradi.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Tezkor havolalar</h3>
+                <p><a href="https://www.google.com/maps/place/Xiva+shahar+11-maktab" target="_blank" rel="noopener noreferrer">📍 Manzil</a></p>
+                <p><a href="#contact" class="footer-link">📞 Bog'lanish</a></p>
+                <p><a href="mailto:maktab.uz@gmail.com">📧 Elektron pochta</a></p>
+                <p><a href="#contact" class="footer-link">📝 Yangilik yuborish</a></p>
+            </div>
+            <div class="footer-section">
+                <h3>Aloqa</h3>
+                <p>📞 +998 71 123 45 67</p>
+                <p>📧 maktab.uz@gmail.com</p>
+                <p>📍 Xiva sh., Yunusobod tumani</p>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2026 Maktab Yangiliklari Portali. Barcha huquqlar himoyalangan.</p>
+        </div>
+    </footer>
+        <!-- Login Modal - Yangilangan -->
+    <div id="loginModal" class="modal">
+        <div class="modal-content login-modal">
+            <div class="modal-left">
+                <div class="modal-left-content">
+                    <h2>Xush kelibsiz!</h2>
+                    <p>Maktab yangiliklaridan xabardor bo'ling</p>
+                    <div class="modal-features">
+                        <div class="modal-feature">
+                            <i class="fas fa-newspaper"></i>
+                            <span>So'nggi yangiliklar</span>
+                        </div>
+                        <div class="modal-feature">
+                            <i class="fas fa-calendar-alt"></i>
+                            <span>Tadbirlar kalendari</span>
+                        </div>
+                        <div class="modal-feature">
+                            <i class="fas fa-images"></i>
+                            <span>Foto galereya</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="modal-right">
+                <span class="close-modal" onclick="closeLoginModal()">&times;</span>
+                <h2 class="modal-title">Kirish</h2>
+                <form id="loginForm" onsubmit="handleLogin(event)">
+                    <div class="input-group">
+                        <i class="fas fa-envelope input-icon"></i>
+                        <input type="email" id="loginEmail" placeholder="Email" required>
+                    </div>
+                    <div class="input-group">
+                        <i class="fas fa-lock input-icon"></i>
+                        <input type="password" id="loginPassword" placeholder="Parol" required>
+                        <i class="fas fa-eye toggle-password" onclick="togglePassword('loginPassword')"></i>
+                    </div>
+                    <div class="modal-options">
+                        <label class="checkbox-container">
+                            <input type="checkbox">
+                            <span class="checkmark"></span>
+                            Eslab qol
+                        </label>
+                        <a href="#" class="forgot-password">Parolni unutdingizmi?</a>
+                    </div>
+                    <button type="submit" class="modal-submit-btn">
+                        <i class="fas fa-sign-in-alt"></i>
+                        Kirish
+                    </button>
+                    <div class="modal-footer">
+                        Hisobingiz yo'qmi?
+                        <a href="#" onclick="switchToRegister()">Ro'yxatdan o'tish</a>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Register Modal - Yangilangan -->
+    <div id="registerModal" class="modal">
+        <div class="modal-content register-modal">
+            <div class="modal-left register-left">
+                <div class="modal-left-content">
+                    <h2>Ro'yxatdan o'ting!</h2>
+                    <p>Hisob yarating va barcha imkoniyatlardan foydalaning</p>
+                    <div class="modal-features">
+                        <div class="modal-feature">
+                            <i class="fas fa-bell"></i>
+                            <span>Bildirishnomalar</span>
+                        </div>
+                        <div class="modal-feature">
+                            <i class="fas fa-bookmark"></i>
+                            <span>Saqlangan yangiliklar</span>
+                        </div>
+                        <div class="modal-feature">
+                            <i class="fas fa-comment"></i>
+                            <span>Fikr bildirish</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="modal-right">
+                <span class="close-modal" onclick="closeRegisterModal()">&times;</span>
+                <h2 class="modal-title">Ro'yxatdan o'tish</h2>
+                <form id="registerForm" onsubmit="handleRegister(event)">
+                    <div class="input-group">
+                        <i class="fas fa-user input-icon"></i>
+                        <input type="text" id="registerName" placeholder="To'liq ism" required>
+                    </div>
+                    <div class="input-group">
+                        <i class="fas fa-envelope input-icon"></i>
+                        <input type="email" id="registerEmail" placeholder="Email" required>
+                    </div>
+                    <div class="input-group">
+                        <i class="fas fa-lock input-icon"></i>
+                        <input type="password" id="registerPassword" placeholder="Parol" required>
+                        <i class="fas fa-eye toggle-password" onclick="togglePassword('registerPassword')"></i>
+                    </div>
+                    <div class="input-group">
+                        <i class="fas fa-lock input-icon"></i>
+                        <input type="password" id="registerConfirmPassword" placeholder="Parolni tasdiqlang" required>
+                        <i class="fas fa-eye toggle-password" onclick="togglePassword('registerConfirmPassword')"></i>
+                    </div>
+                    <div class="password-strength" id="passwordStrength">
+                        <div class="strength-bar"></div>
+                        <div class="strength-bar"></div>
+                        <div class="strength-bar"></div>
+                        <span class="strength-text">Parol kuchi</span>
+                    </div>
+                    <div class="modal-options">
+                        <label class="checkbox-container">
+                            <input type="checkbox" required>
+                            <span class="checkmark"></span>
+                            <span class="terms-text">Foydalanish shartlariga <a href="#">roziman</a></span>
+                        </label>
+                    </div>
+                    <button type="submit" class="modal-submit-btn">
+                        <i class="fas fa-user-plus"></i>
+                        Ro'yxatdan o'tish
+                    </button>
+                    <div class="modal-footer">
+                        Hisobingiz bormi?
+                        <a href="#" onclick="switchToLogin()">Kirish</a>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
